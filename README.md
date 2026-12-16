@@ -127,6 +127,46 @@ life_philosophy: "Code is poetry. AI is the canvas."
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- 🌟 FEATURED PROJECTS                                                        -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+### 🌟 Featured Projects
+
+<div align="center">
+
+  <a href="https://github.com/red1-for-hek/portfolio-website">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=red1-for-hek&repo=portfolio-website&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9" alt="portfolio-website"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/red1-for-hek/DRISHTI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=red1-for-hek&repo=DRISHTI&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9" alt="DRISHTI"/>
+  </a>
+
+  <br/><br/>
+
+  <a href="https://github.com/red1-for-hek/Flood-Spaces-2.0">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=red1-for-hek&repo=Flood-Spaces-2.0&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9" alt="Flood-Spaces-2.0"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/red1-for-hek/phoenix3.0">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=red1-for-hek&repo=phoenix3.0&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9" alt="phoenix3.0"/>
+  </a>
+
+</div>
+
+<br/>
+
+| Project | What it is |
+|---------|------------|
+| [**portfolio-website**](https://github.com/red1-for-hek/portfolio-website) | 3D interactive developer-portfolio template (React + TS + Three.js + GSAP + WebGL, AI chat & chessbot) → **live at [redoyanul.me](https://www.redoyanul.me)** |
+| [**DRISHTI**](https://github.com/red1-for-hek/DRISHTI) | Multi-expert **LLM router** experiment — 7 specialist open-weights models behind one chat UI, 100% free-tier infra |
+| [**Flood-Spaces-2.0**](https://github.com/red1-for-hek/Flood-Spaces-2.0) | Flood-awareness platform for Bangladesh — live alerts, affected-area mapping, relief coordination |
+| [**phoenix3.0**](https://github.com/red1-for-hek/phoenix3.0) | AI assistant project (Python) — experimentation ground for agents & automation |
+| [**smart-election-by-blockchain**](https://github.com/red1-for-hek/smart-election-by-blockchain) | Blockchain-based e-voting concept implementation |
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 🏆 ACHIEVEMENTS SECTION                                                     -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
@@ -250,7 +290,7 @@ life_philosophy: "Code is poetry. AI is the canvas."
 <h4>🤖 AI & Machine Learning</h4>
 <p>
   <a href="https://www.tensorflow.org/" target="_blank"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow" title="TensorFlow"/></a>
-  <a href="https://pytorch.org/" target="_blank"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" title="PyTorch"/></a>
+  <a href="https://www.pytorch.org/" target="_blank"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" title="PyTorch"/></a>
   <a href="https://opencv.org/" target="_blank"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" title="OpenCV"/></a>
   <a href="https://scikit-learn.org/" target="_blank"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn" title="Scikit-learn"/></a>
 </p>
